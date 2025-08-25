@@ -12,8 +12,9 @@ public class login_page {
         this.driver = driver;
         PageFactory.initElements(driver, this);
     }
- 
+    
     @FindBy(name = "user-name")
+	public
     WebElement userName;
  
     @FindBy(name = "password")
